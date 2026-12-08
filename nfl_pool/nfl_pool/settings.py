@@ -188,6 +188,9 @@ MESSAGE_TAGS = {
 
 # --- NFL Pool ---
 ODDS_API_KEY = os.environ.get('ODDS_API_KEY', '')
+# Where sync_scores gets results: 'odds' (The Odds API) or 'espn'.
+# ESPN 403s requests from Railway, so 'odds' is the default.
+SCORES_SOURCE = os.environ.get('SCORES_SOURCE', 'odds')
 
 # --- Email (used by the send_pick_reminders cron command) ---
 # Gmail SMTP: EMAIL_HOST_USER is the sending Gmail address, EMAIL_HOST_PASSWORD is a
